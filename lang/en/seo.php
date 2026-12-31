@@ -1,0 +1,50 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'types' => [
+        'product' => 'Product',
+        'category' => 'Category',
+        'page' => 'Page',
+    ],
+    'llms' => [
+        'facts' => 'Facts',
+        'categories' => 'Categories',
+        'pages' => 'Pages',
+        'more' => 'More information',
+        'sitemap' => 'Sitemap with all products',
+        'contact' => 'Contact',
+        'imprint' => 'Legal notice',
+        'privacy' => 'Privacy policy',
+        'terms' => 'Terms and conditions',
+    ],
+    'admin' => [
+        'menu' => 'SEO',
+        'meta' => 'Meta data',
+        'item' => 'Item',
+        'title' => 'Meta title',
+        'title_hint' => 'Empty = automatic “Name – Site name”. About 60 characters max.',
+        'description' => 'Meta description',
+        'description_hint' => 'Empty = generated from the description. About 120–160 characters.',
+        'image' => 'Social media image',
+        'image_hint' => 'URL or path; empty = first product image.',
+        'noindex' => 'No index',
+        'redirects' => 'Redirects',
+        'from_path' => 'Old path',
+        'from_path_hint' => 'e.g. /produkt/demo_snowflake/ – domain and slashes are ignored.',
+        'to' => 'Target',
+        'to_hint' => 'Path (/alle-produkte) or full URL. Leave empty for 410.',
+        'status' => 'Status',
+        'status_301' => '301 – permanent',
+        'status_302' => '302 – temporary',
+        'status_410' => '410 – gone',
+        'hits' => 'Hits',
+        'last_hit_at' => 'Last hit',
+        'is_active' => 'Active',
+        'not_found' => '404 log',
+        'path' => 'Path',
+        'referer' => 'Referer',
+        'last_seen_at' => 'Last seen',
+    ],
+];
