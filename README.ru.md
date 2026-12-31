@@ -6,6 +6,10 @@ SEO для [MoonShine](https://getmoonshine.app) v5 (Laravel 13): метадан
 
 Требуется `schilinskialexander/moonshine-translatable`; магазин и страницы поддерживаются, если они установлены.
 
+![moonshine-seo: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-seo/main/docs/images/seo.png)
+
+![moonshine-seo: Снимок экрана 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-seo/main/docs/images/seo-meta.png)
+
 ## Возможности
 
 - **Метаданные** для каждого товара, категории или страницы (админ-панель: SEO → Метаданные). Пустые поля заполняются автоматически:

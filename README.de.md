@@ -6,6 +6,10 @@ SEO für [MoonShine](https://getmoonshine.app) v5 (Laravel 13): Meta-Angaben, Op
 
 Benötigt `schilinskialexander/moonshine-translatable`; Shop und Seiten werden unterstützt, wenn installiert.
 
+![moonshine-seo: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-seo/main/docs/images/seo.png)
+
+![moonshine-seo: Bildschirmfoto 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-seo/main/docs/images/seo-meta.png)
+
 ## Funktionen
 
 - **Meta-Angaben** je Produkt, Kategorie oder Seite (Admin: SEO → Meta-Angaben). Leere Felder werden automatisch befüllt:

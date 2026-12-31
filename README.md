@@ -6,6 +6,10 @@ SEO for [MoonShine](https://getmoonshine.app) v5 (Laravel 13): meta data, Open G
 
 Requires `schilinskialexander/moonshine-translatable`; the shop and pages are supported if installed.
 
+![moonshine-seo: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-seo/main/docs/images/seo.png)
+
+![moonshine-seo: Screenshot 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-seo/main/docs/images/seo-meta.png)
+
 ## Features
 
 - **Meta data** per product, category or page (admin: SEO → Meta data). Empty fields are filled automatically:
